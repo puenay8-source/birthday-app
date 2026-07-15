@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Sis</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ff69b4">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>🎂 Happy Birthday 🎂</h1>
+
+        <h2>Dear Phyu 💖</h2>
+
+        <div class="cancer">
+            ♋ Cancer Queen ♋
+        </div>
+
+        <p>
+            Wishing you endless happiness, good health,
+            success, and lots of love on your special day.
+            May all your dreams come true. ✨
+        </p>
+
+        <button onclick="showWish()">
+            Open Birthday Message 💌
+        </button>
+
+        <div id="message"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js")
+    .then(() => console.log("Service Worker Registered"))
+    .catch(err => console.log(err));
+}
+</script>
+</body>
+</html>
